@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Filament\Resources\Regions\Pages;
+
+use App\Filament\Resources\Regions\RegionsResource;
+use Filament\Actions\DeleteAction;
+use Filament\Resources\Pages\EditRecord;
+
+class EditRegions extends EditRecord
+{
+    protected static string $resource = RegionsResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            DeleteAction::make(),
+        ];
+    }
+}
